@@ -45,6 +45,10 @@ export ERGO_SSH_HOST=my-spark-head
 ./clients/claude-sparks-ergo
 ```
 
+On the first interactive launch, Claude Code may ask for a theme and whether to use the displayed API key. Select **Yes** for the launcher’s local placeholder ending in `loopback-only`. Your SSH key authenticates the connection to the Spark. Subsequent sessions reuse the same local profile.
+
+We verified the launcher with Claude Code 2.1.336 against the live two-Spark instance. The client invoked `Read` on a fresh local file and returned its exact contents in two turns. That run took 58 seconds inside the client, including both prompts and generations.
+
 ## Measurements
 
 The table reports native generated tokens per second for one request on one pair of Sparks. The fixed test used the same 512 input token IDs, forced 256 output tokens, greedy sampling, and no prompt cache. Prompt processing and time to first token are separate. All results are observations from this pair.
@@ -54,6 +58,10 @@ The table reports native generated tokens per second for one request on one pair
 | R192Fast, layer split | 4,096 | 8.72 |
 | R192Fast, equal tensor split | 4,096 | 11.91, 12.00, 12.01 |
 | R192Fast, equal tensor split, corrected tokenizer and stop rules, packed RPC controls | 16,384 | 11.90, 11.97, 11.98 |
+| Same corrected target with n-gram speculation | 16,384 | 11.24, 11.32, 11.33 |
+| Same corrected target with ten CPU cores generating DSpark drafts | 16,384 | 5.87, 5.84, 5.84 |
+
+The published serving profile uses target-only decoding. The CPU draft accepted 137 of 313 proposed tokens per run. Its draft and verification work cost more time than those accepted tokens saved. The n-gram path accepted four of 27 proposed tokens per run on this fixture.
 
 On the corrected 16K profile, a project-data question returned the correct JSON at 11.47 tok/s in 65.24 seconds. One structured tool call produced the expected arguments at 11.28 tok/s in 10.49 seconds and selected the expected row. A JavaScript implementation generated at 11.45 tok/s but failed all seven fixture groups on a syntax error. Those three individual samples used seed 42 and Amazon’s suggested temperature 1.0 and top-p 0.99. They illustrate the difference between decode speed and time to a usable result.
 

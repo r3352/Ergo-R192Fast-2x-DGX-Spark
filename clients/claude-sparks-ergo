@@ -5,7 +5,6 @@ import contextlib
 import json
 import os
 from pathlib import Path
-import secrets
 import shutil
 import signal
 import socket
@@ -72,8 +71,9 @@ def environment(route, profile, context):
     env.update({
         "CLAUDE_CONFIG_DIR": str(profile),
         "ANTHROPIC_BASE_URL": route,
-        # Bare mode requires a key. The loopback server accepts a fresh local value.
-        "ANTHROPIC_API_KEY": secrets.token_hex(24),
+        # Bare mode requires an API-key value. SSH authenticates the actual connection.
+        # A constant local placeholder lets Claude Code remember its first-run choice.
+        "ANTHROPIC_API_KEY": "sk-local-ergo-ssh-loopback-only",
         "ANTHROPIC_MODEL": MODEL,
         "ANTHROPIC_SMALL_FAST_MODEL": MODEL,
         "CLAUDE_CODE_SUBAGENT_MODEL": MODEL,
