@@ -1,0 +1,50 @@
+--- a/ggml/src/ggml-rpc/ggml-rpc.cpp
++++ b/ggml/src/ggml-rpc/ggml-rpc.cpp
+@@ -1568,8 +1568,8 @@
+ 
+ class rpc_server {
+ public:
+-    rpc_server(std::vector<ggml_backend_t> all_backends, const char * cache_dir)
+-        : backends(std::move(all_backends)), cache_dir(cache_dir) {
++    rpc_server(std::vector<ggml_backend_t> all_backends, const char * cache_dir, const std::string & listen_host)
++        : backends(std::move(all_backends)), cache_dir(cache_dir), listen_host(listen_host) {
+         stored_graphs.resize(backends.size());
+         comm_states.resize(backends.size());
+         ggml_init_params params {
+@@ -1656,6 +1656,7 @@
+ 
+     std::vector<ggml_backend_t> backends;
+     const char * cache_dir;
++    const std::string listen_host;
+     std::unordered_set<ggml_backend_buffer_t> buffers;
+     // computed graphs cached per backend, keyed by uid
+     std::vector<std::unordered_map<uint64_t, stored_graph>> stored_graphs;
+@@ -2338,7 +2339,7 @@
+ 
+     // Rank 0 listens and accepts world-1 peers; every other rank connects back to it.
+     if (request.rank == 0) {
+-        socket_ptr srv = socket_t::create_server("0.0.0.0", request.port);
++        socket_ptr srv = socket_t::create_server(listen_host.c_str(), request.port);
+         if (srv == nullptr) {
+             LOG_ERROR("[%s] failed to listen on comm port %u\n", __func__, request.port);
+             return true;
+@@ -2666,8 +2667,8 @@
+ }
+ 
+ static void rpc_serve_client(const std::vector<ggml_backend_t> & backends, const char * cache_dir,
+-                             socket_ptr sock) {
+-    rpc_server server(backends, cache_dir);
++                             socket_ptr sock, const std::string & listen_host) {
++    rpc_server server(backends, cache_dir, listen_host);
+     uint8_t cmd;
+     if (!sock->recv_data(&cmd, 1)) {
+         return;
+@@ -2833,7 +2834,7 @@
+             return;
+         }
+         LOG_INFO("Accepted client connection\n");
+-        rpc_serve_client(backends, cache_dir, client_socket);
++        rpc_serve_client(backends, cache_dir, client_socket, host);
+         LOG_INFO("Client connection closed\n");
+     }
+     rpc_transport_shutdown();

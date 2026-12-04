@@ -1,0 +1,63 @@
+--- a/src/llama-vocab.cpp
++++ b/src/llama-vocab.cpp
+@@ -2137,6 +2137,7 @@
+     llama_token special_fim_sep_id = LLAMA_TOKEN_NULL; // file separator
+ 
+     // tokenizer flags
++    bool ergo_decode_user_spaces    = false;
+     bool add_space_prefix           = false;
+     bool add_bos                    = false;
+     bool add_eos                    = false;
+@@ -2282,6 +2283,8 @@
+ 
+ void llama_vocab::impl::load(llama_model_loader & ml, const LLM_KV & kv) {
+     struct gguf_context * ctx = ml.metadata;
++    const char * recover_spaces = std::getenv("ERGO_TRIAL_DETOKENIZE_USER_SPACES");
++    ergo_decode_user_spaces = ml.get_arch() == LLM_ARCH_ERGO && recover_spaces && std::strcmp(recover_spaces, "1") == 0;
+ 
+     // determine vocab type
+     {
+@@ -3429,6 +3432,20 @@
+         }
+     }
+ 
++    const char * amazon_eog = std::getenv("ERGO_TRIAL_AMAZON_EOG");
++    if (ml.get_arch() == LLM_ARCH_ERGO && amazon_eog && std::strcmp(amazon_eog, "1") == 0) {
++        const auto text_eos = token_to_id.find("<eos>");
++        const auto turn_eos = token_to_id.find("<ctrl100>");
++        if (n_tokens != 262144 || text_eos == token_to_id.end() || text_eos->second != 1 ||
++                turn_eos == token_to_id.end() || turn_eos->second != 248) {
++            throw std::runtime_error("Ergo tokenizer does not match the Amazon generation configuration");
++        }
++        // Amazon generation_config.json declares eos_token_id [1, 248]. Its turn delimiter is <ctrl100>.
++        special_eog_ids = { text_eos->second, turn_eos->second };
++        special_eos_id = turn_eos->second;
++        special_eot_id = turn_eos->second;
++    }
++
+     // build special tokens cache
+     {
+         for (llama_token id = 0; id < (llama_token) n_tokens; ++id) {
+@@ -4084,7 +4101,8 @@
+     // ref: https://github.com/ggml-org/llama.cpp/pull/7587#discussion_r1620983843
+     static const int attr_special = LLAMA_TOKEN_ATTR_UNKNOWN | LLAMA_TOKEN_ATTR_CONTROL;
+     const llama_token_attr attr = token_get_attr(token);
+-    if (!special && (attr & attr_special)) {
++    // Cross-model EOG heuristics may also mark a genuine Ergo USER_DEFINED piece as CONTROL.
++    if (!special && (attr & attr_special) && !(ergo_decode_user_spaces && (attr & LLAMA_TOKEN_ATTR_USER_DEFINED))) {
+         return 0;
+     }
+ 
+@@ -4122,6 +4140,12 @@
+             case LLAMA_VOCAB_TYPE_WPM:
+             case LLAMA_VOCAB_TYPE_SPM:
+             case LLAMA_VOCAB_TYPE_UGM: {
++                // Ergo represents user-defined runs of spaces with SentencePiece metaspace.
++                if (ergo_decode_user_spaces && (attr & LLAMA_TOKEN_ATTR_USER_DEFINED)) {
++                    std::string result = token_text;
++                    llama_unescape_whitespace(result);
++                    return _try_copy(result.data(), result.size());
++                }
+                 // NOTE: we accept all unsupported token types,
+                 // suppressing them like CONTROL tokens.
+                 if (attr & (attr_special | LLAMA_TOKEN_ATTR_USER_DEFINED)) {

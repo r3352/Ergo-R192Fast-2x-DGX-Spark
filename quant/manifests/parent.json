@@ -1,0 +1,45 @@
+{
+  "source": "HumanjavaEnterprises/Ergo-upstream-GGUF",
+  "source_revision": "41911d3f65fd20b412cff90316d5eef926f01801",
+  "selection": "goutam/Ergo-REAP-192E-MXFP4",
+  "selection_revision": "44cdc2e688557e2ffb9475ead2a64bc82d0d835b",
+  "selection_sha256": "d693d384712987280c6ee675b204394066389787de43c13d7ee54bdfdd506f32",
+  "selection_git_blob": "b528c2cac6649f5bf9532168209f6ec68a6897a5",
+  "shards": [
+    {
+      "name": "Ergo-IQ2_XXS-onecard-00001-of-00007.gguf",
+      "bytes": 44080329952,
+      "sha256": "fa4f1789452061a7609d18d62b821181758108c5d0c5280f1d5d05b6b4b70b6c"
+    },
+    {
+      "name": "Ergo-IQ2_XXS-onecard-00002-of-00007.gguf",
+      "bytes": 44136889568,
+      "sha256": "9249ef1a892d6d32ecbfa9365db58af1fc6742c426c9a1f52f25591a6e6e42a5"
+    },
+    {
+      "name": "Ergo-IQ2_XXS-onecard-00003-of-00007.gguf",
+      "bytes": 44136889568,
+      "sha256": "2eb07968be3c0a741fd3bcc7a44447ebe6eae98cff52d83befe6248d8546b00d"
+    },
+    {
+      "name": "Ergo-IQ2_XXS-onecard-00004-of-00007.gguf",
+      "bytes": 44136889568,
+      "sha256": "4bf76dde5dae67c5d4288a8ef607e53dcb9950d258eba67600ce23cd104dd991"
+    },
+    {
+      "name": "Ergo-IQ2_XXS-onecard-00005-of-00007.gguf",
+      "bytes": 44136889568,
+      "sha256": "82a1d40540334dbc7b60cd4bff3a472439cbff18330507a218c6d80d7c0df949"
+    },
+    {
+      "name": "Ergo-IQ2_XXS-onecard-00006-of-00007.gguf",
+      "bytes": 44136889568,
+      "sha256": "886b6699f2f52101a14977f36c944cdba6e50e789a9303fffca1f03ca6bf986b"
+    },
+    {
+      "name": "Ergo-IQ2_XXS-onecard-00007-of-00007.gguf",
+      "bytes": 20276261696,
+      "sha256": "82c026140ae74b45aeb3d116161dfb1d5b3b0186f9bc0607a201ae192514751b"
+    }
+  ]
+}

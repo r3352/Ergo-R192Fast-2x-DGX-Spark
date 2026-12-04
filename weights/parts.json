@@ -1,0 +1,1251 @@
+{
+  "format": 1,
+  "part_bytes": 1073741824,
+  "total_bytes": 208675330432,
+  "weights_manifest_sha256": "14dcaebcc36599465917a530831bf74c2ae609f9984c90510004290fb5407b3d",
+  "files": [
+    {
+      "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf",
+      "bytes": 31577107424,
+      "sha256": "08cc38a4734e49114a9d6ee29c14b7c465da1ea40fc1925af7a77306d0d80193",
+      "parts": [
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0001",
+          "offset": 0,
+          "bytes": 1073741824,
+          "sha256": "dc95d25b6695e95d1c56946a40cbc3149fc5ba2c2885be77bb49a24b049b6317"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0002",
+          "offset": 1073741824,
+          "bytes": 1073741824,
+          "sha256": "a174225e525fc4e84fcbf1defd273fa08644fd5c75c7688985fc31e815090df9"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0003",
+          "offset": 2147483648,
+          "bytes": 1073741824,
+          "sha256": "5c55b57c524b3dbc8b60544cbfc7e8d3cd5634de853764c4af5ceeccbcc64eda"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0004",
+          "offset": 3221225472,
+          "bytes": 1073741824,
+          "sha256": "65d82ccce4b9324963de09478ee90824b1c9791cb3284aa83a3d98c88f9cdcc6"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0005",
+          "offset": 4294967296,
+          "bytes": 1073741824,
+          "sha256": "34d0573e843b2a2fc9fc6062c81eab507282d57cba53d15a1867f4d18c409073"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0006",
+          "offset": 5368709120,
+          "bytes": 1073741824,
+          "sha256": "bc74955c65b258c8c547260d70f936fe11b963f41130fc627e2f2739bfca1c82"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0007",
+          "offset": 6442450944,
+          "bytes": 1073741824,
+          "sha256": "e148c27cac74460f4786f731029749271812224b395f4b6b4ea774a436199841"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0008",
+          "offset": 7516192768,
+          "bytes": 1073741824,
+          "sha256": "1e7e1bd47604cef0aa0cea8a9e63bdae06cb9b5f562708042cb8546fd2b2ad8d"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0009",
+          "offset": 8589934592,
+          "bytes": 1073741824,
+          "sha256": "ccb6d2ae12bf04770764c50d308d74fa9ba116a371760442ed905e2972f04167"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0010",
+          "offset": 9663676416,
+          "bytes": 1073741824,
+          "sha256": "d26edf02ee6cd05ea43075d2beb3477fdd9cd849c3c66b19b9b572bbb8f455ec"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0011",
+          "offset": 10737418240,
+          "bytes": 1073741824,
+          "sha256": "5e756db91eb3c2fe2a2e863d94f82ac1e41ca064e847dbfb341ea35f31c4fdf6"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0012",
+          "offset": 11811160064,
+          "bytes": 1073741824,
+          "sha256": "7db9ef7e62564e74eb42e9a65fd2d8c37843f3132472572b8cd4290f395ddf25"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0013",
+          "offset": 12884901888,
+          "bytes": 1073741824,
+          "sha256": "45bbf5d04a64e9b4dbe8c8b05030aeb3e199507cdc8023fa186a90ed44d2c4e5"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0014",
+          "offset": 13958643712,
+          "bytes": 1073741824,
+          "sha256": "1a2fff6399588e10a02e2830ba299c03b4c855ec035fd42b2bfc10480647ba28"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0015",
+          "offset": 15032385536,
+          "bytes": 1073741824,
+          "sha256": "9a5abd8e845f0047b46915c6c5f95386f84fb3ea4ac75526ddd5bce4a30d296b"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0016",
+          "offset": 16106127360,
+          "bytes": 1073741824,
+          "sha256": "747b6ac4b939b7cb004d0594b663a3837585d28aee765088baf2966984ca1cb8"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0017",
+          "offset": 17179869184,
+          "bytes": 1073741824,
+          "sha256": "b026e634ad009477a72f32f457b686d48893fb227d6c8d35122042c84dcede53"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0018",
+          "offset": 18253611008,
+          "bytes": 1073741824,
+          "sha256": "8dd58141ebc6023cb193335f256808057f5e3ca0686be60d5628d519b2772da7"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0019",
+          "offset": 19327352832,
+          "bytes": 1073741824,
+          "sha256": "1ffa96858457dd60f6a4e33840886a40f6a8cc78eef35b8bf6d64922d7379bc4"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0020",
+          "offset": 20401094656,
+          "bytes": 1073741824,
+          "sha256": "7b5ddcaf4a9b32bc4facc2cf84f7981234f05a5119ec5d729a21a0851f60c1ca"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0021",
+          "offset": 21474836480,
+          "bytes": 1073741824,
+          "sha256": "95e0599a17820a706aa145ae9171e0e876c3a67b93cc8ab0d0a3211fcee598e4"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0022",
+          "offset": 22548578304,
+          "bytes": 1073741824,
+          "sha256": "cab6573290efabefdcd1ab6d9ca5867edbfab1be6c3e85af23bed90c86ae6ab1"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0023",
+          "offset": 23622320128,
+          "bytes": 1073741824,
+          "sha256": "e23a4b4e311b4b0933bf6c5757ed3660f432a0d8380e4324e497ce9275945c67"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0024",
+          "offset": 24696061952,
+          "bytes": 1073741824,
+          "sha256": "f7b1ba078aa2c82993cb45c8fac92b680688066268b545720babb48996683f8e"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0025",
+          "offset": 25769803776,
+          "bytes": 1073741824,
+          "sha256": "a8c5ee2c03c0a6cf82ac8f5c7aa4633267fb154fb64966d53fb5ea0bb556bab1"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0026",
+          "offset": 26843545600,
+          "bytes": 1073741824,
+          "sha256": "85b7b72006d84b58f890186816e8b45248ad8badef10ac424d50b96677977b6a"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0027",
+          "offset": 27917287424,
+          "bytes": 1073741824,
+          "sha256": "7adfd2886794001a5f5b81004ce94efbfb4cefcad5a75adbfc430b4ed73a396f"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0028",
+          "offset": 28991029248,
+          "bytes": 1073741824,
+          "sha256": "920a9b5333d649a6bbbc21eef2c815c87ab0c522de3cef0d2bfc20ca83c8b3a3"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0029",
+          "offset": 30064771072,
+          "bytes": 1073741824,
+          "sha256": "dd51490f5c51288fd89a09fa8795c30657c37460e6714e4ce1b1be304ea09668"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00001-of-00007.gguf.part0030",
+          "offset": 31138512896,
+          "bytes": 438594528,
+          "sha256": "f4cb35a3ea160d3e4ea3f8f5d42c05fb250a0380744c69ba59fddd66bc7c6bc2"
+        }
+      ]
+    },
+    {
+      "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf",
+      "bytes": 32434778848,
+      "sha256": "be7cc6479fe20ac18d5ea09296f717453f4948e254ef4a3ad115fae51e8604cd",
+      "parts": [
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0001",
+          "offset": 0,
+          "bytes": 1073741824,
+          "sha256": "cb6344e25a956e7352e82a642d393522155717003b6aef03a65e06e43d8729fb"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0002",
+          "offset": 1073741824,
+          "bytes": 1073741824,
+          "sha256": "f7db521f57b1f0cdd09987cee79d7eaeebfe16ca333cd24eff1a066f1e01f5d2"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0003",
+          "offset": 2147483648,
+          "bytes": 1073741824,
+          "sha256": "502de863c3edc4990439a4ec378937f3e87b7b036ceb323b19854c9125c647bc"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0004",
+          "offset": 3221225472,
+          "bytes": 1073741824,
+          "sha256": "b0ef6661ffd85c0181a4300ce30812712e289193c9ac3a7745d4f5573c2ccf01"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0005",
+          "offset": 4294967296,
+          "bytes": 1073741824,
+          "sha256": "172514aeefb83fc5ef75bf2fe4e532218c9a815e1d540dae91dbdebf749cfbf5"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0006",
+          "offset": 5368709120,
+          "bytes": 1073741824,
+          "sha256": "59981fb4f672150c9210f4271b12502f4958ff7bb209053e21c582f3e44c37bd"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0007",
+          "offset": 6442450944,
+          "bytes": 1073741824,
+          "sha256": "97d7b2ddffc628121628de959f0482ede04126349f103f9e449be8edaaf61c2e"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0008",
+          "offset": 7516192768,
+          "bytes": 1073741824,
+          "sha256": "8b303a2d9a7ef72bd76c3ce4121ed6fb54b5c04dc06614553c07cfcaafd64107"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0009",
+          "offset": 8589934592,
+          "bytes": 1073741824,
+          "sha256": "fd027bd03b3eb55bbddcef3902d7bd3bb88b1d06c1771e9289683af00df07ada"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0010",
+          "offset": 9663676416,
+          "bytes": 1073741824,
+          "sha256": "dbf7d8c86551535389ac42ae740f032ecf3a1f6900f8725a0eb1d55be0536512"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0011",
+          "offset": 10737418240,
+          "bytes": 1073741824,
+          "sha256": "0a951efb6f4fead04dcd8e1fd5e677c1d443a19d38a8fd739faa4a3e68500450"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0012",
+          "offset": 11811160064,
+          "bytes": 1073741824,
+          "sha256": "564a10fc751e629a9fb27e18c24ede4dfbb005a6c5caa5f6d7afb7037cd5fed2"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0013",
+          "offset": 12884901888,
+          "bytes": 1073741824,
+          "sha256": "e7e06bc9582e6a1d67f6d969953d534df6664c92ac4bacacf6078fe2ee4647ce"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0014",
+          "offset": 13958643712,
+          "bytes": 1073741824,
+          "sha256": "a00ec726d26a76a3c484a484fd8e6924a6f84c84235fb7c3c8bf5bbb73aa866b"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0015",
+          "offset": 15032385536,
+          "bytes": 1073741824,
+          "sha256": "603bd1802f276604be37e72c586f80988321627747e085cd00619db3f090c7d7"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0016",
+          "offset": 16106127360,
+          "bytes": 1073741824,
+          "sha256": "e8fa28da22bfffe95d2e1484c81b46024d5bc2a9f6a44394f923306b8891975a"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0017",
+          "offset": 17179869184,
+          "bytes": 1073741824,
+          "sha256": "813f7806ed3e2550a1fb9c68e883f6a2a0d384069dd87395c5e31c07bc99006d"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0018",
+          "offset": 18253611008,
+          "bytes": 1073741824,
+          "sha256": "6b19bf7cb5c3677768f54bfc1b800ffbb98e0ca7c6c6d7f3778bee6241bd03c5"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0019",
+          "offset": 19327352832,
+          "bytes": 1073741824,
+          "sha256": "339d5ad26a831d7b8fa72482ccc3c4b0b847121b27bb645350d443d8017ee770"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0020",
+          "offset": 20401094656,
+          "bytes": 1073741824,
+          "sha256": "948338b2662fe0b85626d2b634341f6798213bd96973d30c930b62c853fd8b32"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0021",
+          "offset": 21474836480,
+          "bytes": 1073741824,
+          "sha256": "4ee49d6b614ab500f208c0d61beb1ecc9b059321fdf3b3d2d996b34e79148523"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0022",
+          "offset": 22548578304,
+          "bytes": 1073741824,
+          "sha256": "fa924dc53a62671f5f9da9c760eddb992683e9d48efb408e237476be88874d15"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0023",
+          "offset": 23622320128,
+          "bytes": 1073741824,
+          "sha256": "f38cdc2f21831bd9f6c8c8fb7407575af46761e5aa8b63e2b81dba2048da9c56"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0024",
+          "offset": 24696061952,
+          "bytes": 1073741824,
+          "sha256": "f1666d5f33fcab91b8ed51f8eedc0a0d9c5c3f3eaf9de78c722d5f778a7ca469"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0025",
+          "offset": 25769803776,
+          "bytes": 1073741824,
+          "sha256": "c66215d9a94f9068b1da2404ff1266a84dda5d24bd2d127c521845ae29884002"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0026",
+          "offset": 26843545600,
+          "bytes": 1073741824,
+          "sha256": "e1f18b5cc6446232b101fc01476b0e37630a1ed5a03622cb723095764c4a6727"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0027",
+          "offset": 27917287424,
+          "bytes": 1073741824,
+          "sha256": "18cd13bc2f9eda7b1b58839ea60cf1672eafee1794d3bd40bcf11640f160526c"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0028",
+          "offset": 28991029248,
+          "bytes": 1073741824,
+          "sha256": "04d309c005d4621708de1a651b4785cdb306a872c3ad7f0da37667c7fcff88bf"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0029",
+          "offset": 30064771072,
+          "bytes": 1073741824,
+          "sha256": "89f2c328df8e68e9e1b8135ff57b8fef19e647748c31ffbf697121f9019039ea"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0030",
+          "offset": 31138512896,
+          "bytes": 1073741824,
+          "sha256": "13a5601d64ff36cc93424a502f2a980d06eb2465185f8c650e8f5f7947013a1c"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00002-of-00007.gguf.part0031",
+          "offset": 32212254720,
+          "bytes": 222524128,
+          "sha256": "f845a86bbd6667cb2187ceb8abb739c305fe09345f8afa782d641fa9e674c1c1"
+        }
+      ]
+    },
+    {
+      "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf",
+      "bytes": 32434778848,
+      "sha256": "c3e91f4ad97238d3148e1635cd4a7857650f1442a4c6a5ae62a1569990803bde",
+      "parts": [
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0001",
+          "offset": 0,
+          "bytes": 1073741824,
+          "sha256": "b5eca29f61c40aadbc261a79be810817fa782d620f7ff5423e3fcf39869da77f"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0002",
+          "offset": 1073741824,
+          "bytes": 1073741824,
+          "sha256": "d78e5894f33912aa953115d8400cab0cf07a7ca160eb641b08326853cabfab0f"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0003",
+          "offset": 2147483648,
+          "bytes": 1073741824,
+          "sha256": "5ed0ca46329340a467f28b155baf4275cd3a4c4ad17c8433973825f0485a0908"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0004",
+          "offset": 3221225472,
+          "bytes": 1073741824,
+          "sha256": "1340ffc6b12d36b63f842304530edfe06ab8fa1696d25ddd774a7581ec5bc216"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0005",
+          "offset": 4294967296,
+          "bytes": 1073741824,
+          "sha256": "a430fb5dc26462dae50d1f427d68368b5fbd5af8ca3683589726853b3563286a"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0006",
+          "offset": 5368709120,
+          "bytes": 1073741824,
+          "sha256": "4e0e0c9e31e44f2b0f9c28cccccffbba81cc3762be6f73cec4271c2b183b3d4e"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0007",
+          "offset": 6442450944,
+          "bytes": 1073741824,
+          "sha256": "a07fea6519ac8ff430de7d5a0ff69838bc256fd3fb29f36eb8b67d72dfe0f556"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0008",
+          "offset": 7516192768,
+          "bytes": 1073741824,
+          "sha256": "4cb812583196ea33aded59b2992fa5a004bb56d1e65992d49daaf72da2db4867"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0009",
+          "offset": 8589934592,
+          "bytes": 1073741824,
+          "sha256": "129a4c59b16b87ff1e0fbaa5f003ebbd960a6a89a32a5b5949027dfc3613ab11"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0010",
+          "offset": 9663676416,
+          "bytes": 1073741824,
+          "sha256": "a58329059264b1ff14a7d6954b13791219566629627a168873d2a308b2569c8c"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0011",
+          "offset": 10737418240,
+          "bytes": 1073741824,
+          "sha256": "4b87f2b56d6430e0e38318310860164ed2050fb4628bbd7fe6d043e016048c5d"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0012",
+          "offset": 11811160064,
+          "bytes": 1073741824,
+          "sha256": "515e091d9c965304616431e954f5206c9c1b6079e048909e7bd2c7d5fdb04f1c"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0013",
+          "offset": 12884901888,
+          "bytes": 1073741824,
+          "sha256": "ff5c8aa61799324297eca10d5b74ea11e7be2f0e8c72267d68ef3e819ad2ece9"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0014",
+          "offset": 13958643712,
+          "bytes": 1073741824,
+          "sha256": "7eefd5421df8dd6b3b30dee00b03bf7ed3975e40c67cb24059e350d3ce7b195b"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0015",
+          "offset": 15032385536,
+          "bytes": 1073741824,
+          "sha256": "378a01e2a4ad583a61c642f843971ed64b28900bc1d47098349a50880c9ba0e7"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0016",
+          "offset": 16106127360,
+          "bytes": 1073741824,
+          "sha256": "79a8dc3696487f82169ec7bf2fbe0e1eed590485e1acc6795d6864a1af9dc01b"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0017",
+          "offset": 17179869184,
+          "bytes": 1073741824,
+          "sha256": "97d8eb0cd6052cf3c81dd6c233561c9645aa4dabed66b29918de363c0e781477"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0018",
+          "offset": 18253611008,
+          "bytes": 1073741824,
+          "sha256": "79722db4437f42abdf4034e05cf96e210b485a281374bd088a69ac23f77e5f03"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0019",
+          "offset": 19327352832,
+          "bytes": 1073741824,
+          "sha256": "e29033d03426e2c3d887564c9e63394f169c16c64b0653d75b504ea64a7a2285"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0020",
+          "offset": 20401094656,
+          "bytes": 1073741824,
+          "sha256": "2f6c185b0599d19109693d291eb8b9af15bc291caa3ca34907c7cfdd0e110741"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0021",
+          "offset": 21474836480,
+          "bytes": 1073741824,
+          "sha256": "e023375b4d0428b71c95333c57f8f9f2b919c65c4fd49b243b0a19119b0b8afb"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0022",
+          "offset": 22548578304,
+          "bytes": 1073741824,
+          "sha256": "f1916097b73f55cdf267298e616839a6ea8793c1ae19816144fa86386f26cf6b"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0023",
+          "offset": 23622320128,
+          "bytes": 1073741824,
+          "sha256": "47f470fae46e316dd9c65088e544ac1ef45e5b22ebb1db696fa4eff6d9a6e058"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0024",
+          "offset": 24696061952,
+          "bytes": 1073741824,
+          "sha256": "c81430399cd62fd41c7ffe109785841b7b00c949b2342fe5af618f9ca06f3fc7"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0025",
+          "offset": 25769803776,
+          "bytes": 1073741824,
+          "sha256": "d1c57c2ea1f35e5df275b105ca876d9f6acb38e2bb03fd59fc05f973a0ca3c9c"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0026",
+          "offset": 26843545600,
+          "bytes": 1073741824,
+          "sha256": "70ef56344d53ac3ee268abad88457ffce70f1a36b46a703d627f5691952a6c04"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0027",
+          "offset": 27917287424,
+          "bytes": 1073741824,
+          "sha256": "e03c133b42a65564ac895f0c13b74ec53dffa2f8e84e74b5361dcc5c5f06408f"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0028",
+          "offset": 28991029248,
+          "bytes": 1073741824,
+          "sha256": "db91e6d2adf734186f44e2a681dc356fde75f523b08119f30954711bc1c7a47e"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0029",
+          "offset": 30064771072,
+          "bytes": 1073741824,
+          "sha256": "2b0b753cf21fb9dd3ab51d3a2f294c651468a239a74db525c67673a0eb8c639a"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0030",
+          "offset": 31138512896,
+          "bytes": 1073741824,
+          "sha256": "e7aba0486548bd7bb7927b9925c54d3ba8e557a212a7f0c3cca572194ecd893c"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00003-of-00007.gguf.part0031",
+          "offset": 32212254720,
+          "bytes": 222524128,
+          "sha256": "0ec826f121b1cffc3f6ba9fbbc948b3240cec0aab3fd651c7cd059e567470743"
+        }
+      ]
+    },
+    {
+      "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf",
+      "bytes": 32434778848,
+      "sha256": "dd8261faee219de8cc97326095078b5aad64ebb1f403b517b4177965e2c460cd",
+      "parts": [
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0001",
+          "offset": 0,
+          "bytes": 1073741824,
+          "sha256": "60824ef36d0267e619bffa13c6fa67ef5f4524c779d63075c2875a77adf3a5eb"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0002",
+          "offset": 1073741824,
+          "bytes": 1073741824,
+          "sha256": "dec30ffbc7bf63165b4780c79fd96f7e79fd67c283ccce6609388602861df150"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0003",
+          "offset": 2147483648,
+          "bytes": 1073741824,
+          "sha256": "2fcbdcdb1a762ffcd061926ddd7ac3eb91abc75c90648388577992b222be31b3"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0004",
+          "offset": 3221225472,
+          "bytes": 1073741824,
+          "sha256": "1a9945995f293ea6ec88189dad388ce95119ae24819dd5793d43c8675f528b19"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0005",
+          "offset": 4294967296,
+          "bytes": 1073741824,
+          "sha256": "2406a1987c1176a429b07d599808fc49c75e6ccbc3b3675486d8b5ea69605155"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0006",
+          "offset": 5368709120,
+          "bytes": 1073741824,
+          "sha256": "ae10ddcd09a31563909d4f25cbaebfbdb9baabbf003b7f80681eb03ab8f02faa"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0007",
+          "offset": 6442450944,
+          "bytes": 1073741824,
+          "sha256": "2a01d8309fffbbe97fb276f3eb7c14f54ea859f3a354fc6ad2f714ac5072a1ed"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0008",
+          "offset": 7516192768,
+          "bytes": 1073741824,
+          "sha256": "fb6267bc4337d0690921c7093f49a86102df9310f6544140493bd35bbf5f8b38"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0009",
+          "offset": 8589934592,
+          "bytes": 1073741824,
+          "sha256": "0943cb1dd05b75ecec5e7797ca6d53894591190e1ce5aa556c583ddeac2dd6d0"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0010",
+          "offset": 9663676416,
+          "bytes": 1073741824,
+          "sha256": "e7088f4393861126d6a3933d9954d542976fc681978d09112fb924b2ad43f76a"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0011",
+          "offset": 10737418240,
+          "bytes": 1073741824,
+          "sha256": "c78ee46cc6c9745bd64a3a83d15e58b25d30789f0377bacd10bce014a12eeb15"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0012",
+          "offset": 11811160064,
+          "bytes": 1073741824,
+          "sha256": "2594082fc27a68364fb6ae0a9df4ab9deda376b0a6a782190505af87a06fab36"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0013",
+          "offset": 12884901888,
+          "bytes": 1073741824,
+          "sha256": "b766a0a12537e552a2ca619fbb40b1c469e518c7451698b3f3340cacf289065d"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0014",
+          "offset": 13958643712,
+          "bytes": 1073741824,
+          "sha256": "25a9f77725b822085ba4cc9a734e992c41f331f5f3f1bf8def1ffba6c981bf15"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0015",
+          "offset": 15032385536,
+          "bytes": 1073741824,
+          "sha256": "cf5995161e8e730b7915b07cce92508974bf92c23aba0a9c8b57ad3fb297b7b0"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0016",
+          "offset": 16106127360,
+          "bytes": 1073741824,
+          "sha256": "4be09f4fab82a9a892b829828fa132c28269d70a4b3e0441a8a1a44f36b17a39"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0017",
+          "offset": 17179869184,
+          "bytes": 1073741824,
+          "sha256": "bbd2c36210c410d90aaa9200940fe25a9f993a5362b6dc2600f65c22389d537f"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0018",
+          "offset": 18253611008,
+          "bytes": 1073741824,
+          "sha256": "5e1ad1b0dda23adf9bafaeffc6b5f6be8e3105c4e6d8cbec27e6f74c99559f63"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0019",
+          "offset": 19327352832,
+          "bytes": 1073741824,
+          "sha256": "625d01f752aa1f34f4afdd7c18eaee1f8ce3031ab067918222d2c5b6c0d41e59"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0020",
+          "offset": 20401094656,
+          "bytes": 1073741824,
+          "sha256": "274487dac8e50d982f0718a1b0bc36c305069d3167ff48f9ec95d73a6c8ca3d6"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0021",
+          "offset": 21474836480,
+          "bytes": 1073741824,
+          "sha256": "8d3d10bee17b3ad5b31286a41f6ca4d1f9530610b1878bff2748533a67bb362b"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0022",
+          "offset": 22548578304,
+          "bytes": 1073741824,
+          "sha256": "6ae71e9f7d5255cc23292559d100e36956422433f198036ea0d0b4590ed69796"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0023",
+          "offset": 23622320128,
+          "bytes": 1073741824,
+          "sha256": "421178b6cc0a1c894574f6c5413788c86b5086f641cf967dc21e951801959d44"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0024",
+          "offset": 24696061952,
+          "bytes": 1073741824,
+          "sha256": "3d40d2ad83b669534cd16fa53d1791b80301acc172c80f599ea40ca7f02c9c9f"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0025",
+          "offset": 25769803776,
+          "bytes": 1073741824,
+          "sha256": "945f7eda80459d787439925831a909d53b94f51b0913eeaf3971e97318e28265"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0026",
+          "offset": 26843545600,
+          "bytes": 1073741824,
+          "sha256": "b28b62d6846414731cce1acfe4b9fa45b1e873b76c8fa6f1fc665c647f728d3b"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0027",
+          "offset": 27917287424,
+          "bytes": 1073741824,
+          "sha256": "5a8797b54d1187894418eae83ee16eb3a32e3113ef2dfa80fe5fd4aeb833d885"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0028",
+          "offset": 28991029248,
+          "bytes": 1073741824,
+          "sha256": "9d9f2c968c60ab89c5ac7a50c386db50b5895cc8df65466986d925c8526e71e1"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0029",
+          "offset": 30064771072,
+          "bytes": 1073741824,
+          "sha256": "9e4ad38d339ae39cd537e01ab51abb3bbc39cae422069902148c1dc4ac8e77a2"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0030",
+          "offset": 31138512896,
+          "bytes": 1073741824,
+          "sha256": "be9c71ca5db794ade8e17edb477d202d2f927a58d5b992693ce21aac75d0356a"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00004-of-00007.gguf.part0031",
+          "offset": 32212254720,
+          "bytes": 222524128,
+          "sha256": "ed97e77218591917d18f069f8051be2d890727131dd2e2f0dc223bcc97cbc306"
+        }
+      ]
+    },
+    {
+      "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf",
+      "bytes": 32434778848,
+      "sha256": "f20c9190ff130b3263391635fd3543a20302e5ab17f621bf4303d8a337cbe651",
+      "parts": [
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0001",
+          "offset": 0,
+          "bytes": 1073741824,
+          "sha256": "251ab732409c7a485ac32714a90f9f38dea40d0efdec3b98da85579a2933e77d"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0002",
+          "offset": 1073741824,
+          "bytes": 1073741824,
+          "sha256": "d7cade0a651bb9fa852632b862df43fc793121f278364e9ab39dc0ead5e20a65"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0003",
+          "offset": 2147483648,
+          "bytes": 1073741824,
+          "sha256": "4c56c231c14dee60d93a5f9d63a422afd97c66e7f5c06c9588358f7b85b2de55"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0004",
+          "offset": 3221225472,
+          "bytes": 1073741824,
+          "sha256": "09d042a662dc9570a18a9d0c2391c57705e21be8d273d38bd6a2d646023d3b2b"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0005",
+          "offset": 4294967296,
+          "bytes": 1073741824,
+          "sha256": "4a666c2d3661090d38f8e61b384228d90beae0930a53c231ce3cf50ce9bdbb54"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0006",
+          "offset": 5368709120,
+          "bytes": 1073741824,
+          "sha256": "47639bb35e23908c43ccc5c03a860661373fb7ed4efc55b28c032a68be948314"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0007",
+          "offset": 6442450944,
+          "bytes": 1073741824,
+          "sha256": "ad17eb2866140778945abc55960638b729df980295c7d223cc965090c3bd6b9b"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0008",
+          "offset": 7516192768,
+          "bytes": 1073741824,
+          "sha256": "2c55fc9c63ab155fe3d79e977a681765f4a290698298e9c27446b325e5dbe26a"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0009",
+          "offset": 8589934592,
+          "bytes": 1073741824,
+          "sha256": "d4e56d94d15e0e83c91e35dbe36ffa61efa5a4f10dcac38ab40145126473c330"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0010",
+          "offset": 9663676416,
+          "bytes": 1073741824,
+          "sha256": "65d62c89f5014006008ed843519390981ebb0185b90f4dda4dae1a4d5b37d02a"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0011",
+          "offset": 10737418240,
+          "bytes": 1073741824,
+          "sha256": "45f30347d597772dbfe4e901c8bc674039eea47b65bcaa456ac9de07e8c1a67e"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0012",
+          "offset": 11811160064,
+          "bytes": 1073741824,
+          "sha256": "176529ac4c5378c243ad1679942f5fe999102624f351243db7910bb0fccfb6ff"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0013",
+          "offset": 12884901888,
+          "bytes": 1073741824,
+          "sha256": "a260a4b7886bcf4c94c1ad40b7f696a546baa0eaa42cc04b64e722eecd5c98cc"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0014",
+          "offset": 13958643712,
+          "bytes": 1073741824,
+          "sha256": "674d821e60a3327618f14847c473664adf8f6efee35bf81c17cc515887e4698b"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0015",
+          "offset": 15032385536,
+          "bytes": 1073741824,
+          "sha256": "ba10f0522b5bc9a38a02b0d968a7879b91bebeec6b8fdaddd831eec68e60f49f"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0016",
+          "offset": 16106127360,
+          "bytes": 1073741824,
+          "sha256": "78c143b80b0a56029ad97b4a52f5e39e9e0ef1381ae7dcaf984d09a4e1a561b6"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0017",
+          "offset": 17179869184,
+          "bytes": 1073741824,
+          "sha256": "20fa5a3fa53531b61cce14e9485b823531854851ecf32afc6d91689da8c45004"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0018",
+          "offset": 18253611008,
+          "bytes": 1073741824,
+          "sha256": "2a34c329a19bab603e0eec0e1aefe8447d3c49ff3adf09286e771368860cfbf1"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0019",
+          "offset": 19327352832,
+          "bytes": 1073741824,
+          "sha256": "faa94317e664c0b33296f4385ff7d5abd2551aff79433a91551b80f2a7881c1a"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0020",
+          "offset": 20401094656,
+          "bytes": 1073741824,
+          "sha256": "f416e5e08498cb809998173b8ac4b446c6878c37bec1ee8e6f7220a29fb81730"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0021",
+          "offset": 21474836480,
+          "bytes": 1073741824,
+          "sha256": "d14a0508757c25c90104de4fbec5ca7c9fc7b7ec52e86a233ccc7d8b6262f94c"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0022",
+          "offset": 22548578304,
+          "bytes": 1073741824,
+          "sha256": "04c3fe9f4669bd3671fc12869ca48dd42771fbcacd54b561bed495b345812414"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0023",
+          "offset": 23622320128,
+          "bytes": 1073741824,
+          "sha256": "a013cfa6540dbf58916a3233de2fb2c0010a141e56568cab205b494675e93004"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0024",
+          "offset": 24696061952,
+          "bytes": 1073741824,
+          "sha256": "c5c8675e4ac89dbb6e5cd45f8f924fec95643a0b3147148d8e87428a15b90157"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0025",
+          "offset": 25769803776,
+          "bytes": 1073741824,
+          "sha256": "0c4acb3da1c3cb173a4ff33ab4fd2753c464ba8d89e4d1b2d77fe2b22059c1c8"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0026",
+          "offset": 26843545600,
+          "bytes": 1073741824,
+          "sha256": "18a42e24867179ebefb8596817b91180041bdd2fc79f4698a76333241cc9fe8f"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0027",
+          "offset": 27917287424,
+          "bytes": 1073741824,
+          "sha256": "ca2d6d644f8737cae9c7642329e6291e1bdd04e8ae26cf4201ca12b9982ab9b8"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0028",
+          "offset": 28991029248,
+          "bytes": 1073741824,
+          "sha256": "0303258b5778fac0d70b5fd7d2989e19c0bd45f411aa099cd3f5d22b4f33c3bc"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0029",
+          "offset": 30064771072,
+          "bytes": 1073741824,
+          "sha256": "32ed7c40de0002a0d21fbf6160a9d97887f6ed8bfe3af695409ebdbc2436c8ff"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0030",
+          "offset": 31138512896,
+          "bytes": 1073741824,
+          "sha256": "d61930fa8711da31b023c04e29c4b205f7056d6fb60a875d98536e2b4f0bff16"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00005-of-00007.gguf.part0031",
+          "offset": 32212254720,
+          "bytes": 222524128,
+          "sha256": "dd3167b367bc64308ae6b18f0a611c1d2466d58a0cfccfab83c377b5598b37b8"
+        }
+      ]
+    },
+    {
+      "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf",
+      "bytes": 32434778848,
+      "sha256": "4acf390d0a8209db42684c2bfbcbe7f57183cd8f4e187463b6962f92c261d4f1",
+      "parts": [
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0001",
+          "offset": 0,
+          "bytes": 1073741824,
+          "sha256": "2cd1eeb62274d11c298717b5bd934e3c20113a557d15fa4c17a48e6bf5ec5781"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0002",
+          "offset": 1073741824,
+          "bytes": 1073741824,
+          "sha256": "28d817f6155ea48901cc730b41818243bb7526db9813e960ad7cdd40e9bfab51"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0003",
+          "offset": 2147483648,
+          "bytes": 1073741824,
+          "sha256": "00b112a8862cef29613108573cebc62ed710916603396bc5d7f62dcd03bb07a2"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0004",
+          "offset": 3221225472,
+          "bytes": 1073741824,
+          "sha256": "39a4fbf1a2c5b0d54b7b1c7e6dca8617ce244e5e040e43cd92837a44eb42b9cc"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0005",
+          "offset": 4294967296,
+          "bytes": 1073741824,
+          "sha256": "6cac1e2027fdb0d6103012cc87928cce39c975e4bd6253cf89af6e0bd5d6c685"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0006",
+          "offset": 5368709120,
+          "bytes": 1073741824,
+          "sha256": "36e01c7241dc1c82555176f198e1eb398ee959ab129987c7c4a5cc8184201bca"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0007",
+          "offset": 6442450944,
+          "bytes": 1073741824,
+          "sha256": "0ee6efb559d117d7afdb8dd8dece93fbf40766fb031dad27f63312c66fabfff3"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0008",
+          "offset": 7516192768,
+          "bytes": 1073741824,
+          "sha256": "7126cc8b92a124dcc18b0e28c2e5070a9b2f1ec3d08fa1ffddf1b5cc5030c095"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0009",
+          "offset": 8589934592,
+          "bytes": 1073741824,
+          "sha256": "fa519679a3bbc4f6ab53780132c4b988d98b7827e0a4ec884aad583657421b26"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0010",
+          "offset": 9663676416,
+          "bytes": 1073741824,
+          "sha256": "16d6468bb957c4ef27d25d7a0e6a21d425402f70f1ea1745a1fec01c03d8e969"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0011",
+          "offset": 10737418240,
+          "bytes": 1073741824,
+          "sha256": "973d0f5b10a5f89f035e8949d938b4df273cc44baceace01b066441a8486d36f"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0012",
+          "offset": 11811160064,
+          "bytes": 1073741824,
+          "sha256": "5ba18de93cda3134dc50d3ef197d0a2b97eba3584f9601f85abefee7955acc58"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0013",
+          "offset": 12884901888,
+          "bytes": 1073741824,
+          "sha256": "c094555fd2dd7f9af0c660a1946a00290064f668db1e8d29e946dee11c8912f3"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0014",
+          "offset": 13958643712,
+          "bytes": 1073741824,
+          "sha256": "a4c8183846b9e42fa30b8f89d1b25060c3432509f55cb5965d8f2bb1491fed70"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0015",
+          "offset": 15032385536,
+          "bytes": 1073741824,
+          "sha256": "480761b5c04891900ccaa5101cace3b43e9cb775ba1985ee717265da26e1f7fe"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0016",
+          "offset": 16106127360,
+          "bytes": 1073741824,
+          "sha256": "161c4278d1b842689b4d567ec4911b2b872748d777c843041d0389e0a510b83e"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0017",
+          "offset": 17179869184,
+          "bytes": 1073741824,
+          "sha256": "52fad54ea49f044dd7fc25ef17b0427b351bfdf25d87829b8b4e1fc4ff01c065"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0018",
+          "offset": 18253611008,
+          "bytes": 1073741824,
+          "sha256": "fe3b2ae047b0a80989bc30014cabc8eb06108845e0280a4855ee3effc470fb42"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0019",
+          "offset": 19327352832,
+          "bytes": 1073741824,
+          "sha256": "8431135b49d997eb699b3ba2d073c66574545e5109406801238f598780c9bc29"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0020",
+          "offset": 20401094656,
+          "bytes": 1073741824,
+          "sha256": "ba604dcbd7444311b9c300e8073a1e175d1e06b222498f76e9dba3fad5e5f32c"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0021",
+          "offset": 21474836480,
+          "bytes": 1073741824,
+          "sha256": "a9c83767818005c7a1dcfef9769a58e901fc6e1c1dc71934199c01f8a26b9c85"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0022",
+          "offset": 22548578304,
+          "bytes": 1073741824,
+          "sha256": "d5f1cad46703b07acc793855d8c1be1f806dbba4a1021d501af5e31af176f0c9"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0023",
+          "offset": 23622320128,
+          "bytes": 1073741824,
+          "sha256": "ebfd252e17aec8f72c5ff571cd37fc7e4949c3557c4969981943782e74a8ccbd"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0024",
+          "offset": 24696061952,
+          "bytes": 1073741824,
+          "sha256": "ca39b80fcc9af9a83b551da993e932eaa59aee9371577e91d50d4024f72abb86"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0025",
+          "offset": 25769803776,
+          "bytes": 1073741824,
+          "sha256": "a8e3b142e53ac52ba4c95211c7af9fccd07bbde4ae4a838aaab50031dc3a4704"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0026",
+          "offset": 26843545600,
+          "bytes": 1073741824,
+          "sha256": "068eca8e991e3ea21bb1744603f5c3c9443f644f4050ca54ca5cc9640f429f14"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0027",
+          "offset": 27917287424,
+          "bytes": 1073741824,
+          "sha256": "0655c1fbcfb1f0395742ea979cce669505102f41cc993e3ea0b537b34e867d28"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0028",
+          "offset": 28991029248,
+          "bytes": 1073741824,
+          "sha256": "2ed48ebf1a84df7adf9ca4e661760c3d25a35a3cb0a84bfbf9fb937e3a3d5ae7"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0029",
+          "offset": 30064771072,
+          "bytes": 1073741824,
+          "sha256": "68e9ffaa22f6dd1b79b70992567028cbec2b618e30c04f5e6735ccb68dd96393"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0030",
+          "offset": 31138512896,
+          "bytes": 1073741824,
+          "sha256": "a28e879e635bf3665a9d67428c085e70be4530d2126789d8e9c224a8208b2913"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00006-of-00007.gguf.part0031",
+          "offset": 32212254720,
+          "bytes": 222524128,
+          "sha256": "a1e5372f8cf277d9a6b61b6967f7e952fc017827c3a8181ea20c2b10599d75e8"
+        }
+      ]
+    },
+    {
+      "name": "Ergo-R192Fast-Q4K-Q5Kout-00007-of-00007.gguf",
+      "bytes": 14924328768,
+      "sha256": "c1e1a90c6bfce52972ffbc4e8bb76e2746e3671c892dd414dfb5d394f7ae1901",
+      "parts": [
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00007-of-00007.gguf.part0001",
+          "offset": 0,
+          "bytes": 1073741824,
+          "sha256": "47f92a79e618a0ad357651fd54e495361b7041072af9f659c41934ae5f665598"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00007-of-00007.gguf.part0002",
+          "offset": 1073741824,
+          "bytes": 1073741824,
+          "sha256": "ebeb8212eb47f35f03f0eca57700f0384386b15c404f37a6d6bb44e85f7233e6"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00007-of-00007.gguf.part0003",
+          "offset": 2147483648,
+          "bytes": 1073741824,
+          "sha256": "842a16b41491bd669a1c51804718a94c2dc56f4dbbd6087a632acea830d199ea"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00007-of-00007.gguf.part0004",
+          "offset": 3221225472,
+          "bytes": 1073741824,
+          "sha256": "9868e744b4765eec5fed9a359b0b9567eb83da501580ffcfa08e9990dfdff849"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00007-of-00007.gguf.part0005",
+          "offset": 4294967296,
+          "bytes": 1073741824,
+          "sha256": "9e0660f097aa420aaba16cf1d9554decd27d04cbaae0293d7a72bb6ae34d5e64"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00007-of-00007.gguf.part0006",
+          "offset": 5368709120,
+          "bytes": 1073741824,
+          "sha256": "e03b1273de1a6f6b75f81d33916113c07ab9ebbf8c90070bfb6edd339a05ab4a"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00007-of-00007.gguf.part0007",
+          "offset": 6442450944,
+          "bytes": 1073741824,
+          "sha256": "c761a99210c7d49df4cd16a25b097d7f98658a70ccd670ab0d40325c9e7b6f4f"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00007-of-00007.gguf.part0008",
+          "offset": 7516192768,
+          "bytes": 1073741824,
+          "sha256": "61676a6da430e9d1dfa727bd4165f08c6a55e1a1d2af0b10d601b42d17c8e590"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00007-of-00007.gguf.part0009",
+          "offset": 8589934592,
+          "bytes": 1073741824,
+          "sha256": "e1b42b2f13a69bd124a0e6af53cbebb95eabf93fc495c6343f6f3e8e8c78e2e1"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00007-of-00007.gguf.part0010",
+          "offset": 9663676416,
+          "bytes": 1073741824,
+          "sha256": "d4b61c80eb37adc191857f1a007f1d3e52afe165fd4a998e3e80271a78b99858"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00007-of-00007.gguf.part0011",
+          "offset": 10737418240,
+          "bytes": 1073741824,
+          "sha256": "40d16faacc96780675ce17c72c2f4b3b53fc1f8b6fa7f66be4eea07ee2f1b077"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00007-of-00007.gguf.part0012",
+          "offset": 11811160064,
+          "bytes": 1073741824,
+          "sha256": "40e4ef0f3b3871911bc79915ffdbbfa2488f5f03eb43278f3e940ab2e2b03ea2"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00007-of-00007.gguf.part0013",
+          "offset": 12884901888,
+          "bytes": 1073741824,
+          "sha256": "ddc9dae64c9373e7d1eb50d7b09ce0651d793fd34ecda00712ef012e90ff9013"
+        },
+        {
+          "name": "Ergo-R192Fast-Q4K-Q5Kout-00007-of-00007.gguf.part0014",
+          "offset": 13958643712,
+          "bytes": 965685056,
+          "sha256": "74c16a1e8797a8509c4aad1840df90e5861da7b959dffbb979a45a4c7182b401"
+        }
+      ]
+    }
+  ]
+}

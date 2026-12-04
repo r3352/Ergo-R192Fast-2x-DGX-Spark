@@ -1,0 +1,81 @@
+--- a/ggml/src/ggml-rpc/transport.cpp
++++ b/ggml/src/ggml-rpc/transport.cpp
+@@ -50,7 +50,6 @@
+ 
+ #if defined(GGML_RPC_RDMA) && !defined(GGML_RPC_RDMA_APPLE)
+ static constexpr size_t RDMA_CHUNK    = 256 * 1024;   // 256 KiB per send/recv (fits default 8 MiB memlock)
+-static constexpr int    RDMA_RX_DEPTH = 24;            // pre-posted recv ring: 24 × 256 KiB = 6 MiB
+ // keep polling the CQ for this long after the last activity, then sleep until the next completion
+ static constexpr auto   RDMA_SPIN_TIME = std::chrono::milliseconds(100);
+ 
+@@ -67,7 +66,8 @@
+     void          * tx_buf = nullptr;
+     struct ibv_mr * tx_mr  = nullptr;
+ 
+-    void          * rx_buf = nullptr; // RDMA_RX_DEPTH × RDMA_CHUNK contiguous
++    int             rx_depth = 24; // pre-posted 256 KiB receive slots
++    void          * rx_buf = nullptr;
+     struct ibv_mr * rx_mr  = nullptr;
+     int             rx_head = 0;
+ 
+@@ -295,6 +295,10 @@
+     rdma_local.gid_idx = gid_idx;
+ 
+     rdma = std::make_unique<rdma_conn>();
++    const char * rx96 = std::getenv("ERGO_TRIAL_RPC_RX96");
++    if (rx96 && std::strcmp(rx96, "1") == 0) {
++        rdma->rx_depth = 96;
++    }
+     rdma->ctx = ibctx;
+ 
+     rdma->pd = ibv_alloc_pd(ibctx);
+@@ -303,7 +307,7 @@
+     // without a completion channel rdma_poll() spins all the time, as before
+     rdma->ch  = ibv_create_comp_channel(ibctx);
+     rdma->scq = ibv_create_cq(ibctx, 16, nullptr, rdma->ch, 0);
+-    rdma->rcq = ibv_create_cq(ibctx, RDMA_RX_DEPTH + 4, nullptr, rdma->ch, 0);
++    rdma->rcq = ibv_create_cq(ibctx, rdma->rx_depth + 4, nullptr, rdma->ch, 0);
+     if (!rdma->scq || !rdma->rcq) return false;
+ 
+     ibv_qp_init_attr qia = {};
+@@ -311,7 +315,7 @@
+     qia.recv_cq = rdma->rcq;
+     qia.qp_type = IBV_QPT_RC;
+     qia.cap.max_send_wr     = 4;
+-    qia.cap.max_recv_wr     = RDMA_RX_DEPTH + 4;
++    qia.cap.max_recv_wr     = rdma->rx_depth + 4;
+     qia.cap.max_send_sge    = 1;
+     qia.cap.max_recv_sge    = 1;
+     qia.cap.max_inline_data = 256;
+@@ -321,11 +325,11 @@
+     rdma->max_inline = qia.cap.max_inline_data;
+ 
+     rdma->tx_buf = aligned_alloc(4096, RDMA_CHUNK);
+-    rdma->rx_buf = aligned_alloc(4096, static_cast<size_t>(RDMA_RX_DEPTH) * RDMA_CHUNK);
++    rdma->rx_buf = aligned_alloc(4096, static_cast<size_t>(rdma->rx_depth) * RDMA_CHUNK);
+     if (!rdma->tx_buf || !rdma->rx_buf) return false;
+ 
+     rdma->tx_mr = ibv_reg_mr(rdma->pd, rdma->tx_buf, RDMA_CHUNK, IBV_ACCESS_LOCAL_WRITE);
+-    rdma->rx_mr = ibv_reg_mr(rdma->pd, rdma->rx_buf, static_cast<size_t>(RDMA_RX_DEPTH) * RDMA_CHUNK,
++    rdma->rx_mr = ibv_reg_mr(rdma->pd, rdma->rx_buf, static_cast<size_t>(rdma->rx_depth) * RDMA_CHUNK,
+                            IBV_ACCESS_LOCAL_WRITE | IBV_ACCESS_REMOTE_WRITE);
+     if (!rdma->tx_mr || !rdma->rx_mr) return false;
+ 
+@@ -363,7 +367,7 @@
+         }
+     }
+ 
+-    for (int i = 0; i < RDMA_RX_DEPTH; i++) {
++    for (int i = 0; i < rdma->rx_depth; i++) {
+         if (!rdma->post_rx(i)) return false;
+     }
+ 
+@@ -408,7 +412,7 @@
+     rdma->last_active = std::chrono::steady_clock::now();
+ 
+     LOG_INFO("RDMA activated: qpn=%u->%u mtu=%d rx_depth=%d\n",
+-                  rdma_local.qpn, remote_qpn, 128 << rdma_local.path_mtu, RDMA_RX_DEPTH);
++                  rdma_local.qpn, remote_qpn, 128 << rdma_local.path_mtu, rdma->rx_depth);
+     return true;
+ }
+ 

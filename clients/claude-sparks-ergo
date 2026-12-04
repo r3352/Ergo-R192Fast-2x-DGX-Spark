@@ -1,0 +1,168 @@
+#!/usr/bin/env python3
+"""Run Claude Code against the Ergo server on the Spark head over SSH."""
+import argparse
+import contextlib
+import json
+import os
+from pathlib import Path
+import secrets
+import shutil
+import signal
+import socket
+import subprocess
+import sys
+import time
+from urllib.error import URLError
+from urllib.request import build_opener, HTTPRedirectHandler, ProxyHandler, Request
+
+
+MODEL = "ergo"
+
+
+class LocalOnly(HTTPRedirectHandler):
+    def redirect_request(self, *args):
+        return None
+
+
+def endpoint(url, path, body=None):
+    opener = build_opener(ProxyHandler({}), LocalOnly())
+    data = json.dumps(body).encode() if body is not None else None
+    req = Request(url + path, data=data, headers={"Content-Type": "application/json"})
+    with opener.open(req, timeout=3) as response:
+        return json.load(response)
+
+
+@contextlib.contextmanager
+def tunnel(host, port):
+    with socket.socket() as sock:
+        sock.bind(("127.0.0.1", 0))
+        local = sock.getsockname()[1]
+    route = f"http://127.0.0.1:{local}"
+    args = ["ssh", "-NT", "-o", "BatchMode=yes", "-o", "StrictHostKeyChecking=yes",
+            "-o", "ExitOnForwardFailure=yes", "-o", "ConnectTimeout=8",
+            "-o", "ControlMaster=no", "-o", "ControlPath=none",
+            "-o", "ServerAliveInterval=15", "-o", "ServerAliveCountMax=3",
+            "-L", f"127.0.0.1:{local}:127.0.0.1:{port}", "--", host]
+    link = subprocess.Popen(args, stdin=subprocess.DEVNULL)
+    try:
+        deadline = time.monotonic() + 15
+        while time.monotonic() < deadline and link.poll() is None:
+            try:
+                if endpoint(route, "/health").get("status") == "ok":
+                    break
+            except (OSError, URLError):
+                pass
+            time.sleep(0.25)
+        else:
+            raise RuntimeError("Ergo is unavailable. Check SSH and the Spark head's inference port.")
+        models = endpoint(route, "/v1/models")["data"]
+        active = next((m for m in models if m["id"] == MODEL), None)
+        if link.poll() is not None or active is None:
+            raise RuntimeError("The SSH tunnel must reach a Spark server advertising model 'ergo'.")
+        yield link, route, active
+    finally:
+        link.terminate()
+        link.wait()
+
+
+def environment(route, profile, context):
+    keep = ("HOME", "PATH", "USER", "LOGNAME", "SHELL", "TERM", "LANG", "LC_ALL",
+            "LC_CTYPE", "COLORTERM", "TMPDIR", "TERM_PROGRAM")
+    env = {key: os.environ[key] for key in keep if key in os.environ}
+    env.update({
+        "CLAUDE_CONFIG_DIR": str(profile),
+        "ANTHROPIC_BASE_URL": route,
+        # Bare mode requires a key. The loopback server accepts a fresh local value.
+        "ANTHROPIC_API_KEY": secrets.token_hex(24),
+        "ANTHROPIC_MODEL": MODEL,
+        "ANTHROPIC_SMALL_FAST_MODEL": MODEL,
+        "CLAUDE_CODE_SUBAGENT_MODEL": MODEL,
+        "CLAUDE_CODE_MAX_CONTEXT_TOKENS": str(context),
+        "CLAUDE_CODE_MAX_OUTPUT_TOKENS": str(min(4096, context // 2)),
+        "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+        "CLAUDE_CODE_DISABLE_BUNDLED_SKILLS": "1",
+        "CLAUDE_CODE_IDE_SKIP_AUTO_INSTALL": "1",
+        "CLAUDE_CODE_MAX_RETRIES": "0",
+        "DISABLE_AUTOUPDATER": "1",
+        "ENABLE_CLAUDEAI_MCP_SERVERS": "false",
+        "API_TIMEOUT_MS": "1200000",
+        "NO_PROXY": "127.0.0.1,localhost",
+    })
+    for tier in ("HAIKU", "SONNET", "OPUS", "FABLE", "FABLE_5", "FABLE_5_1"):
+        env[f"ANTHROPIC_DEFAULT_{tier}_MODEL"] = MODEL
+    return env
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="check the model and native Messages API")
+    parser.add_argument("-p", "--print", dest="oneshot", action="store_true")
+    parser.add_argument("--output-format", choices=("text", "json", "stream-json"))
+    parser.add_argument("--verbose", action="store_true")
+    history = parser.add_mutually_exclusive_group()
+    history.add_argument("-c", "--continue", dest="continuation", action="store_true")
+    history.add_argument("-r", "--resume", metavar="SESSION")
+    parser.add_argument("--no-session-persistence", action="store_true")
+    parser.add_argument("prompt", nargs="?")
+    args = parser.parse_args()
+    host = os.environ.get("ERGO_SSH_HOST", "spark-head")
+    port = int(os.environ.get("ERGO_API_PORT", "18082"))
+    if not host or host.startswith("-") or not 0 < port < 65536:
+        parser.error("Check ERGO_SSH_HOST and ERGO_API_PORT.")
+    os.umask(0o077)
+    with tunnel(host, port) as (link, route, model):
+        context = int(model["meta"]["n_ctx"])
+        if args.check:
+            message = {"model": MODEL, "messages": [{"role": "user", "content": "hello"}]}
+            count = endpoint(route, "/v1/messages/count_tokens", message)["input_tokens"]
+            if count < 1:
+                raise RuntimeError("The Messages API returned an invalid token count.")
+            print(f"SSH {host} -> 127.0.0.1:{port} | model {MODEL} | context {context} | Messages API OK")
+            return 0
+        binary = shutil.which("claude")
+        if not binary:
+            raise RuntimeError("Install Claude Code and put 'claude' on PATH.")
+        profile = Path.home() / ".local/state/claude-sparks-ergo"
+        profile.mkdir(mode=0o700, parents=True, exist_ok=True)
+        cmd = [binary, "--bare", "--model", MODEL, "--setting-sources", "",
+               "--strict-mcp-config", "--mcp-config", '{"mcpServers":{}}', "--no-chrome",
+               "--permission-mode", "default", "--tools", "Read,Glob,Grep,Edit,Write"]
+        if args.oneshot:
+            cmd.append("--print")
+        if args.output_format:
+            cmd.extend(["--output-format", args.output_format])
+        if args.verbose:
+            cmd.append("--verbose")
+        if args.continuation:
+            cmd.append("--continue")
+        if args.resume:
+            cmd.extend(["--resume", args.resume])
+        if args.no_session_persistence:
+            cmd.append("--no-session-persistence")
+        if args.prompt is not None:
+            cmd.extend(["--", args.prompt])
+        child = subprocess.Popen(cmd, env=environment(route, profile, context))
+        try:
+            while child.poll() is None:
+                if link.poll() is not None:
+                    raise RuntimeError("The SSH connection to the Sparks closed during the session.")
+                time.sleep(0.2)
+            return child.returncode
+        finally:
+            if child.poll() is None:
+                child.terminate()
+                try:
+                    child.wait(timeout=5)
+                except subprocess.TimeoutExpired:
+                    child.kill()
+                    child.wait()
+
+
+if __name__ == "__main__":
+    signal.signal(signal.SIGTERM, lambda *_: sys.exit(143))
+    try:
+        sys.exit(main())
+    except KeyboardInterrupt:
+        sys.exit(130)
+    except (OSError, RuntimeError, ValueError, KeyError) as exc:
+        sys.exit(f"claude-sparks-ergo: {exc}")

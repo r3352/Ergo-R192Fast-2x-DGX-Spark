@@ -1,0 +1,33 @@
+--- a/ggml/src/ggml-rpc/ggml-rpc.cpp
++++ b/ggml/src/ggml-rpc/ggml-rpc.cpp
+@@ -21,6 +21,7 @@
+ #include <unordered_map>
+ #include <unordered_set>
+ #include <cstring>
++#include <cstdlib>
+ #include <fstream>
+ #include <filesystem>
+ #include <algorithm>
+@@ -515,6 +516,22 @@
+ // No response
+ static bool send_rpc_cmd_payload(socket_ptr sock, enum rpc_cmd cmd, const void * input, size_t input_size, const void * payload, size_t payload_size) {
+     uint8_t cmd_byte = cmd;
++    static const bool pack_controls = [] {
++        const char * flag = std::getenv("ERGO_TRIAL_RPC_PACK_CONTROLS");
++        return flag && std::strcmp(flag, "1") == 0;
++    }();
++    if (pack_controls && (cmd == RPC_CMD_GRAPH_RECOMPUTE || cmd == RPC_CMD_COMM_ALLREDUCE) &&
++            payload_size == 0 && input && input_size <= sizeof(rpc_msg_comm_allreduce_req) &&
++            std::strcmp(sock->transport_name(), "RDMA") == 0) {
++        // Linux RC receives already read across portions of a single completed SEND.
++        // Pack the existing three fields, without changing the request or its byte order.
++        constexpr size_t header = sizeof(cmd_byte) + sizeof(input_size);
++        uint8_t frame[header + sizeof(rpc_msg_comm_allreduce_req)];
++        std::memcpy(frame, &cmd_byte, sizeof(cmd_byte));
++        std::memcpy(frame + sizeof(cmd_byte), &input_size, sizeof(input_size));
++        std::memcpy(frame + header, input, input_size);
++        return sock->send_data(frame, header + input_size) && sock->flush();
++    }
+     if (!sock->send_data(&cmd_byte, sizeof(cmd_byte))) {
+         return false;
+     }
