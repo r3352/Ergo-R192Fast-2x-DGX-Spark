@@ -109,10 +109,10 @@ def main():
         coordinator = [str(bin_dir / "llama-server"), "-m", str(first), "--alias", "ergo",
             "--rpc", f"{a.head_ip}:{a.rpc_port},{a.worker_ip}:{a.rpc_port}", "--device", "RPC0,RPC1",
             "--host", "127.0.0.1", "--port", str(a.api_port), "--split-mode", "tensor", "--tensor-split", "1,1",
-            "--fit", "off", "-ngl", "65", "-lm", "dio", "--no-repack", "-c", "16384", "-np", "1",
-            "-ctk", "f16", "-ctv", "f16", "-b", "512", "-ub", "128", "-fa", "on",
-            "--jinja", "--no-cache-prompt", "--metrics", "--temp", "1.0", "--top-p", "0.99", "--top-k", "0",
-            "--min-p", "0.0", "--repeat-penalty", "1.0"]
+            "--fit", "off", "-ngl", "65", "-lm", "dio", "--no-repack", "-c", "262144", "-np", "1",
+            "-ctk", "q8_0", "-ctv", "q8_0", "-b", "512", "-ub", "128", "-fa", "on",
+            "--jinja", "--metrics", "--temp", "1.0", "--top-p", "0.99", "--top-k", "0",
+            "--min-p", "0.0", "--repeat-penalty", "1.05"]
     if a.print_command:
         for cmd, env in ((rank, rank_env), (coordinator, coord_env)):
             if cmd:
