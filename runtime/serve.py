@@ -111,8 +111,17 @@ def main():
             "--host", "127.0.0.1", "--port", str(a.api_port), "--split-mode", "tensor", "--tensor-split", "1,1",
             "--fit", "off", "-ngl", "65", "-lm", "dio", "--no-repack", "-c", "262144", "-np", "1",
             "-ctk", "q8_0", "-ctv", "q8_0", "-b", "512", "-ub", "128", "-fa", "on",
-            "--jinja", "--metrics", "--temp", "1.0", "--top-p", "0.99", "--top-k", "0",
-            "--min-p", "0.0", "--repeat-penalty", "1.05"]
+            # Measured 2026-12-04. At --temp 0.6 the model corrupted its own output inside a
+            # word: it wrote /Users/matthewz, Desktop/meridan for /Users/matthewzamat/Desktop/
+            # meridan, and in the Meridian run it produced mattmatthewzamat, matthewzamamat and
+            # /Users/matthewz ilustra/. The tokenizer is not at fault, /tokenize and /detokenize
+            # round-trip that path exactly through its matt|hew|z|amat pieces. The same prompt
+            # at 0.3 and at 0.2 is clean, so the cause is sampling across a rare multi-token
+            # word. 0.3 is the measured ceiling that holds. --top-p 0.99 with --top-k 0 and
+            # --min-p 0.0 left no tail cutoff at all, so min-p now drops anything under 5% of
+            # the top token.
+            "--jinja", "--metrics", "--temp", "0.3", "--top-p", "0.95", "--top-k", "0",
+            "--min-p", "0.05", "--repeat-penalty", "1.05"]
     if a.print_command:
         for cmd, env in ((rank, rank_env), (coordinator, coord_env)):
             if cmd:
